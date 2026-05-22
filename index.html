@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Selamat Idul Adha 1446 H - PKBM Mesra</title>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Amiri:ital,wght@0,400;0,700;1,400&family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root {
+    --gold:#c9a227; --gold-light:#f0d060; --gold-dark:#8a6a10;
+    --green-deep:#0d3b1e; --cream:#fdf6e3; --cream-dark:#e8d9b0;
+  }
+  *{margin:0;padding:0;box-sizing:border-box}
+  body{background:var(--green-deep);font-family:'Poppins',sans-serif;min-height:100vh;overflow-x:hidden}
+  .stars-bg{position:fixed;inset:0;z-index:0;background:radial-gradient(ellipse at top,#0d2b10,#050f07);overflow:hidden}
+  .star{position:absolute;border-radius:50%;background:white;animation:twinkle 3s infinite alternate}
+  @keyframes twinkle{0%{opacity:.2;transform:scale(1)}100%{opacity:1;transform:scale(1.4)}}
+  .moon-wrap{position:fixed;top:30px;right:60px;z-index:1;animation:moonFloat 6s ease-in-out infinite}
+  .moon{width:90px;height:90px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#fff9c4,#f0c040);box-shadow:0 0 40px 15px rgba(240,192,64,.45),0 0 80px 30px rgba(240,192,64,.15)}
+  .moon::after{content:'';position:absolute;top:10px;left:25px;width:65px;height:65px;border-radius:50%;background:var(--green-deep)}
+  @keyframes moonFloat{0%,100%{transform:translateY(0)}50%{transform:translateY(-12px)}}
+  .lanterns{position:fixed;top:0;width:100%;z-index:1;pointer-events:none}
+  .lantern-wrap{position:absolute;top:-10px;animation:lanternSwing 4s ease-in-out infinite;transform-origin:top center}
+  .lantern-wrap:nth-child(1){left:8%;animation-delay:0s}
+  .lantern-wrap:nth-child(2){left:25%;animation-delay:.8s}
+  .lantern-wrap:nth-child(3){right:25%;animation-delay:1.4s}
+  .lantern-wrap:nth-child(4){right:8%;animation-delay:.4s}
+  @keyframes lanternSwing{0%,100%{transform:rotate(-8deg)}50%{transform:rotate(8deg)}}
+  .lantern{width:28px;height:46px;border-radius:50% 50% 50% 50% / 40% 40% 60% 60%;background:linear-gradient(160deg,#ff6b00,#cc3300);box-shadow:0 0 18px 6px rgba(255,100,0,.6);position:relative;border:2px solid var(--gold)}
+  .lantern::before{content:'';position:absolute;top:-10px;left:50%;transform:translateX(-50%);width:2px;height:12px;background:var(--gold)}
+  .lantern::after{content:'';position:absolute;bottom:-8px;left:50%;transform:translateX(-50%);width:2px;height:10px;background:var(--gold)}
+  .confetti-container{position:fixed;inset:0;pointer-events:none;z-index:999}
+  .confetti-piece{position:absolute;width:8px;height:8px;top:-10px;animation:confettiFall linear infinite;opacity:0}
+  @keyframes confettiFall{0%{transform:translateY(-10px) rotate(0deg);opacity:1}100%{transform:translateY(100vh) rotate(720deg);opacity:0}}
+  .page{position:relative;z-index:2;padding:20px}
+  .card-main{max-width:960px;margin:0 auto;background:linear-gradient(170deg,rgba(13,59,30,.93),rgba(5,15,7,.97));border:2px solid var(--gold);border-radius:24px;box-shadow:0 0 60px rgba(201,162,39,.25),inset 0 0 80px rgba(201,162,39,.04);overflow:hidden}
+  .header{text-align:center;padding:36px 30px 18px;border-bottom:1px solid rgba(201,162,39,.3)}
+  .logo-wrap{display:flex;align-items:center;justify-content:center;gap:24px;margin-bottom:24px;flex-wrap:wrap}
+  .logo-box{width:110px;height:110px;border-radius:50%;border:3px solid var(--gold);background:#000;overflow:hidden;box-shadow:0 0 20px rgba(201,162,39,.4)}
+  .logo-box img{width:100%;height:100%;object-fit:contain}
+  .arabic-text{font-family:'Amiri',serif;font-size:clamp(26px,5vw,50px);color:var(--gold-light);line-height:1.2;margin-bottom:8px;animation:glowPulse 3s ease-in-out infinite}
+  @keyframes glowPulse{0%,100%{text-shadow:0 0 20px rgba(240,208,96,.3)}50%{text-shadow:0 0 40px rgba(240,208,96,.7)}}
+  .eid-title{font-family:'Cinzel Decorative',serif;font-size:clamp(20px,4vw,40px);letter-spacing:2px;margin-bottom:4px;background:linear-gradient(90deg,#c9a227,#f0d060,#c9a227);background-size:200%;-webkit-background-clip:text;-webkit-text-fill-color:transparent;animation:shimmer 2s linear infinite}
+  @keyframes shimmer{0%{background-position:0%}100%{background-position:200%}}
+  .year-text{font-size:15px;color:var(--cream-dark);letter-spacing:3px;text-transform:uppercase}
+  .ornament-line{display:flex;align-items:center;justify-content:center;gap:12px;margin:14px 0}
+  .ornament-line span{width:80px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+  .diamond{width:8px;height:8px;background:var(--gold);transform:rotate(45deg)}
+  .instansi{text-align:center;padding:12px 30px;background:rgba(201,162,39,.08)}
+  .instansi-name{font-family:'Cinzel Decorative',serif;font-size:clamp(13px,2.2vw,20px);color:var(--gold-light);letter-spacing:1px}
+  .instansi-sub{font-size:13px;color:var(--cream-dark);margin-top:2px}
+  /* hewan cards */
+  .hewan-section{padding:28px 24px;border-top:1px solid rgba(201,162,39,.2);border-bottom:1px solid rgba(201,162,39,.2)}
+  .section-title{text-align:center;margin-bottom:20px;font-family:'Amiri',serif;font-size:20px;color:var(--gold-light);letter-spacing:1px}
+  .hewan-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+  .hewan-card{border-radius:16px;overflow:hidden;border:1.5px solid rgba(201,162,39,.4);background:rgba(0,0,0,.25);transition:transform .3s,box-shadow .3s}
+  .hewan-card:hover{transform:translateY(-4px) scale(1.02);box-shadow:0 12px 30px rgba(201,162,39,.25)}
+  .hewan-card svg{display:block;width:100%}
+  .hewan-card-label{text-align:center;padding:8px;font-size:13px;font-weight:600;color:var(--gold-light);background:rgba(0,0,0,.3);letter-spacing:1px}
+  /* anim breathing for animals */
+  .breathe{animation:breathe 3s ease-in-out infinite;transform-origin:center bottom}
+  @keyframes breathe{0%,100%{transform:scaleY(1)}50%{transform:scaleY(1.03)}}
+  .tail-wag{animation:tailWag 1.2s ease-in-out infinite;transform-origin:left center}
+  @keyframes tailWag{0%,100%{transform:rotate(-15deg)}50%{transform:rotate(15deg)}}
+  .ear-flap{animation:earFlap 2s ease-in-out infinite;transform-origin:bottom center}
+  @keyframes earFlap{0%,100%{transform:rotate(0deg)}50%{transform:rotate(-20deg)}}
+  /* pesan */
+  .pesan-section{padding:28px;text-align:center}
+  .pesan-box{background:rgba(201,162,39,.07);border:1px solid rgba(201,162,39,.3);border-radius:16px;padding:28px 32px}
+  .pesan-text{font-family:'Amiri',serif;font-size:clamp(15px,2.2vw,20px);color:var(--cream);line-height:1.9;margin-bottom:16px}
+  .ttd{margin-top:20px;font-size:14px;color:var(--cream-dark);border-top:1px solid rgba(201,162,39,.2);padding-top:16px}
+  .ttd strong{color:var(--gold-light);font-size:16px}
+  .edit-section{padding:20px 30px 30px;background:rgba(0,0,0,.2);border-top:1px solid rgba(201,162,39,.15)}
+  .edit-section h3{color:var(--gold-light);font-size:13px;margin-bottom:14px;text-transform:uppercase;letter-spacing:2px;opacity:.7}
+  .edit-grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+  .edit-grid input,.edit-grid textarea{background:rgba(255,255,255,.06);border:1px solid rgba(201,162,39,.3);border-radius:8px;color:var(--cream);padding:10px 14px;font-family:'Poppins',sans-serif;font-size:13px;outline:none;transition:border-color .3s;resize:none}
+  .edit-grid input:focus,.edit-grid textarea:focus{border-color:var(--gold)}
+  .edit-grid input::placeholder,.edit-grid textarea::placeholder{color:rgba(253,246,227,.3)}
+  .edit-grid textarea{grid-column:1/-1}
+  .btn-update{margin-top:12px;padding:10px 28px;background:linear-gradient(135deg,var(--gold-dark),var(--gold));border:none;border-radius:8px;color:#1a0f00;font-family:'Poppins',sans-serif;font-weight:700;font-size:14px;cursor:pointer;transition:transform .2s,box-shadow .2s}
+  .btn-update:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(201,162,39,.4)}
+  .footer{text-align:center;padding:16px;font-size:12px;color:rgba(253,246,227,.3);border-top:1px solid rgba(201,162,39,.1)}
+  @media(max-width:600px){.logo-wrap{gap:14px}.logo-box{width:80px;height:80px}.edit-grid{grid-template-columns:1fr}.edit-grid textarea{grid-column:auto}.pesan-box{padding:18px}}
+</style>
+</head>
+<body>
+<div class="stars-bg" id="starsBg"></div>
+<div class="moon-wrap"><div class="moon"></div></div>
+<div class="lanterns">
+  <div class="lantern-wrap"><div class="lantern"></div></div>
+  <div class="lantern-wrap"><div class="lantern"></div></div>
+  <div class="lantern-wrap"><div class="lantern"></div></div>
+  <div class="lantern-wrap"><div class="lantern"></div></div>
+</div>
+<div class="confetti-container" id="confetti"></div>
+<input type="file" id="logoInput" accept="image/*" style="display:none">
+
+<div class="page">
+<div class="card-main">
+
+  <div class="header">
+    <div class="logo-wrap">
+      <div class="logo-box" id="logoBox" onclick="document.getElementById('logoInput').click()" style="cursor:pointer">
+        <img id="logoImg" src="data:image/png;base64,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" alt="Logo PKBM">
+      </div>
+      <div>
+        <div class="arabic-text">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</div>
+        <div class="ornament-line"><span></span><div class="diamond"></div><div class="diamond"></div><div class="diamond"></div><span></span></div>
+        <div class="eid-title">SELAMAT IDUL ADHA</div>
+        <div class="year-text">1446 H &nbsp;/&nbsp; 2025 M</div>
+      </div>
+      <div class="logo-box" onclick="document.getElementById('logoInput').click()" style="cursor:pointer">
+        <img id="logoImg2" src="data:image/png;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAAAAAAQwAABtbnRyUkdCIFhZWiAH4AABAAEAAAAAAABhY3NwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAQAA9tYAAQAAAADTLQAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAlkZXNjAAAA8AAAACRyWFlaAAABFAAAABRnWFlaAAABKAAAABRiWFlaAAABPAAAABR3dHB0AAABUAAAABRyVFJDAAABZAAAAChnVFJDAAABZAAAAChiVFJDAAABZAAAAChjcHJ0AAABjAAAADxtbHVjAAAAAAAAAAEAAAAMZW5VUwAAAAgAAAAcAHMAUgBHAEJYWVogAAAAAAAAb6IAADj1AAADkFhZWiAAAAAAAABimQAAt4UAABjaWFlaIAAAAAAAACSgAAAPhAAAts9YWVogAAAAAAAA9tYAAQAAAADTLXBhcmEAAAAAAAQAAAACZmYAAPKnAAANWQAAE9AAAApbAAAAAAAAAABtbHVjAAAAAAAAAAEAAAAMZW5VUwAAACAAAAAcAEcAbwBvAGcAbABlACAASQBuAGMALgAgADIAMAAxADb/2wBDAAUDBAQEAwUEBAQFBQUGBwwIBwcHBw8LCwkMEQ8SEhEPERETFhwXExQaFRERGCEYGh0dHx8fExciJCIeJBweHx7/2wBDAQUFBQcGBw4ICA4eFBEUHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh4eHh7/wAARCADhAOEDASIAAhEBAxEB/8QAHQABAAICAwEBAAAAAAAAAAAAAAcIBQYDBAkBAv/EAFoQAAEDAwEEBQQKCwsJCQAAAAEAAgMEBQYRBxIhMQgTQVFhFCJxgRYyQlJ0kaHB0dIVIzQ1VoKElLGzwhckMzY3Y2Ryc7LwCSUmJ2Jlg5LxGERGR1dmlaLh/8QAGwEBAAIDAQEAAAAAAAAAAAAAAAMEAQIFBgf/xAA1EQACAQMABQoGAgMBAQAAAAAAAQIDBBEFEiExYRMUIkFRcYGR0fAzNFKhscEGMhUj4UJy/9oADAMBAAIRAxEAPwCmSIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIshjdnrb/faOzW5gfVVcojiaToNSsSkopt7kDsYjjN8yy8MtGPW+WvrXtLhGwgaNHMkngArO7O+iRA0RVmc390h5uore3db65ncfib61N2xzZ1Ztm2KRWu2MZPVyNDqyrLNH1Mnf4Aa6ALfGuXzzSf8sqVKjp2rxHt636fk6NK0ilmZEf/AGZ9j34OVX/yE/11quUdEjCq1jTYrzc7PIBx6zSoYfU4tPyqxbXL6uXT01fRlrKq/PP23EzoU2tx5sbXNk2V7Na1jL1TtmopTpDWwcYnnu8D4FaCvVm92ugvVsqbbc6OKspalhZNDINWuHcvPLpE7MZtmOcOoId+Sz1jeut0znauLOG813i08PiXttCacV9/qqLE19yjXocntW4jNEReiKwREQBERAEREAREQBERAEREAREQBERAEREAREQBT90IbAy4bS6y+TsDo7VRnc17JJDug/8AKHqAVYnocZdj+JUmW1N7rvJnvbTGJgG8+TTreDGgEl3Hu7VxP5FKqtG1eRTcmsYW17Wk/sT2qTqxyXLa5YbL8xxvEKWOe/3OKla7hGwal7/6rW9voUO3vaXmGS70OP0Hsatx5VlQ3erHt7C2P2kX42+PALVporFY3SXi9V/X10g3H19e7fqH/jO4u9A9RXzqw0DUeHcPHBbX57l9z01OyqVI6z6K7X79Dd71tUyvJKh8OOW8WC2HiyurIw+sf4th9owf19fQu5sYzDJW5+cQv98beIZ7a+tgnmYOsjcx7RpqANQd4fEsFYcXzfLA2Sjt5xm3O/71dGnylw720/Z6ZSPQVKmzzZ7ZcRJrmSTXW8SN3X3CsIMpHvW9jR4BdG6rWNvSlRik32La89rf/fAiuY28YqNLLfb/AMN7UI9NLHorxsaqq4j7faKhlUw+BO475Cpra5Rz0n/5A8r+At/WsVPRNRxvKUo/Uvuc+sk6byecaIi+tnHCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiLmpKaoq52wUsEk0ruTGN1KbjKWdiOFctNBPUzNhp4ZJpHcmsaST6gpLxTZHcKsCovkwpItNRFGdXn18vi1UlMhw3A7dvSimoA4cjxkl0+Nx+Vc+rpCEXq0+k+B17fQ9Wcdes9SPEjHDtkd2uZbPeJfsfT8+raN6Rw/QP8AGuilChtmJYJRiVop4Hu4auIdNIfe97j/AI0UeZZtkrpw6nxymFIzTTyiUbzz6G8h/jgowrrjXV1aa2rqpZqgkHrHO1Khdtc3KzWlhdiLPPbKx2W0daX1P36FxLLiObZQ0SU9L7F6F/ETVzdapw/2YOz/AIh9SxNuyTGsfutTbdn2PNyDI6I9XW5BfX6NiJHIA/bD2jq4wwLY+jdtjpMztEFjvdQ2PI6aMMdvcPK2AfwmvaeHnD19qkbMcExnLwx1zt8bKxo0jrqYdVUx/wBWUecPRyXzK50rVtb2VvpGDUVuS3d73OS8Us9XUK9ardQU4y2+/L8mj2LKtqFkZG+uns+X03t5mtYKSr9DCPtTvXp6VIeGbQ8YyiZ1NR1jqK46aut9eOpqox3ljufq1UZXDEs9xMmS1GLK7WDvHQNguLR48o5f/qfArHGoxLN3upKxrW3OhJJieDBV0bu8Hg5pXSlZ2N/DlKLXfH9rZ+vE5Cr16EsVFkse0qAOm/mlPaNncGKU8pFdeZQ5zR2QNOryfS7QfGslaLrtBxNrY6Subllrjb9y3CXdrR4MqOTv+IPxlUfbff8AJskz+ruOV0bqKu3Wxtpy3QRsHtQFe0DoSpG8U6kk4x2rbvfdwJKt3CdPEd7NHREX0MohERAEREAREQBERAEREAREQBEXZt1BWXGpFPRU0k8p9ywa6enuWG0trMpNvCOsueho6quqBBRwSTynk1g1KknE9lFVPu1N8kMUemvUR+2PpP0a+lb4+bEcDo2sldBTEgaRtbvSu8dOJJ9frVCppCCepSWs+B2KGh6jjyld6keO80LFNk1dU7tRfJhSx6a9Sw6uPpPIKSN3D8EotZfJqBpGobzkk5dnEu+VRjle1m612tPYojbYORkJDpX/ADN9A+RR3U1E9VM6apmkmkdze9xJKi5rXuNteWF2In/yFpZ7LWGX9T9+hJ2V7YK+p3qfHqUUEPITSedIR4DkPXqoyq6moq53T1U8k8rub5HFxPxrhRX6VCnRWILByLm7rXMs1JZ/AREUxWP1G98bw+Nxa4ciCpp2e9I/NscEdNeSy/0jeG9UOLZwP7Qc/wAYFQoipX2jbW/hqXNNSXHq7nvXgbwqSg8xeC2belnZSPOw+4A+FWw/sqPtqu3yny+Pq6LBrXSyhuja6d7jUtPe18ZYWn1keCg1FzbX+MaMtKiq0qeGuMvUknc1JrDZMWB7eb/aJRFkMP2Wp9f4RukczR6QNHeg6elTpbr7s82mW19vMtFdWbpc+nmYWys73AHQt07x8apSt0w/AsjvuOSZJYZWF9NUmERiTck3g0O1aeXb3hdCroynVeafRlwKdRwgtaTwS1nPRxbLvVWGXHc5k0lY/UehrwOfgdfSoEyOwXjHbg6gvVvmoqgDXdkHMeB5FSlgu3DLMWq47flME10pI9GuEo3KmMeBPtvxufep+xzLMC2o2mShBpK5pbvTUVTEGytPvtHceGvAgnwKr8vdWvxVrR7UbZaKOIp22/bHbBhthdklkuc0UDp2RCjn8/UuB4NdzHInjr6VBK6VGtCtDXhuNk8hERSmQiIgCIiAIiIAiIgC3nZTllJj09VDc3vFJI3rGbjSSH8uzvH6FoyKOrSjVg4S3Mmt687eoqkN6JDy3aldrk4wWdpttN74HWV3Zz7B4BY/AcPmy+eSqqq98cLZdx5DS+R5014a+HbxWmKYdgH3BV/Cf2WqaxtqUZqCWwq6Vvq86bqSlt/HgZba5i9ix3ZXpZ7dFC59ZGHzbur3Aa83HU/KoIVkOkGNdmTPCqi+dVvVq9goVMLsKOi5ynQ1pPLywt2x3EIHsbWVl5xaSN8QPk9TdupewkA8dBrqNVisTu9ltMUz7haXXCoeRuakBrAPSDx//Fkps6ic3RmM2kHvdGHD4tFVdNSj/bBeVWUZ41MrvO7PZLUDuxWmzVDv6Nf979K7NVhFPFTtqqjFr/FC8kNdQ3GCr1P9UN1WCmzCkqARPiViI/m4Sw/GCu3ZZsHulSyGpp6+w1Djo2eGp34we8l3IKLm7ziM/wA+pNy8EulTfg16GTsuAGvP72xTJavcGr+vqYaIfE4OPyr9w43aS7clstjpj/ScmDf0LoZA7BLPXyRRtuWRzt5vkrA2H/mZxP8AjiuCkzm2Umgp8Fx5zf5+N0x+Nx1W3N2niU/z6mvOISWYU35o7t9weknmY+gvmG0TA3QsivXW6nvJcFHZ4HRShS7WaSNuk2BY+897Iwz9krG7QsuxXJ7Qw0OLss91bLvulhDS2QdoJGh+TsUqpxUX08+BC683NLk8LtymaCrDdGo/6AXUf7wd+rYq8qwvRq/iFdfh5/VsVix+MvEpaX+WfejD7f4YxY4JN1rnidoBPFwBGvq148lCkb3xvD43FrhyIKm3b994IvhA+dQgsXqxVZtov5dGxZRm2TZNa6C3Xy5yVkNDvdSXgbx3tPbEe200GhK11EVNRUVhHRCIiyAiIgCIiAIiIAiIgCIiAKYdgH3BV/Cf2QoeUw7AfuCr+EfshWrP4qKGkvl2bf0gv5Mm/CovnVb1ZHpBfyYt+FRfOq3Le/8Ai+BFoj5fxYREVI6hJ+P7H7jc7bHUy3OGnnkZvCHqy4g6agEgqO7vb6m1XOe31bQ2eB5Y8A6hThhG021PoWiejuM1cxgHUQQb+8QOOhH6TpzXTtmz265hmFVk+V07aCmnlEnkUZ+2OaAA1p7ANAPE+Cv1KFOcY8jtfvecileVac5c52Lq/wCdpq+y/ZbX5SxtzuMjqC0g67+nnyge915DxPq1WtbRKbHqLKqmkxmSSS3xaND3v3tXduh7QpL27Z06mYcMshEEcXCrfGfR9raR2d/xeAhJQ11Th0I7Wt7LFo61V8tUeE9y/bCIirF8KwvRq/iFdfh5/VsVelYXo1fxCuvw8/q2K5Y/G8zmaX+WfejE7fvvBD8IHzqEFN2377ww/CB+gqEUvvim2i/l0ERFTOiEREAREQBERAEREAREQBERAFMOwH731Z/pP7IUPKYdgP3vqx/Sf2QrVn8VFDSfy7Nx6QI/1Xj4XF86rarJdII/6sG+NXF86rat7/4vgRaI+X8WZnE8fq8huPktNo1jAHSyHk0KUKXHMBx/SO6PgdM5uulXICSD3DgNVD9HX1tGx7KSqmgEmm/1by3X4lwefI/3TnOPpJKhpVY01/XL4lmvb1Kz/vhcC2Nnio4qSPyJkDYeDYjG0Ed400+Zdy93EWbHa65Fu95LA6Qt7t0c/kWJwujfbscoKKU+fFAyN2nb5oH6V2s2t0l2w26UUA1mmp3CMd7tCdfkC7bb1Mr3sPLasXVSk9mf2VRqp5aqplqZ3l8sry97j2knUlSVsdw2w5HRVM9233ua/dAbJpuj1HxC1XFcUlvED62qrIqCiYdDJJzOnM6d3ZqpOwLCcQlMs9DXy3VrTo8ibRvDmHBpGo9K5NtRk5KTWVxPRX1zCNNwjJp8Fu/Ro9i2fT33NbjabdUh1roZntkrfcho5Dxd9BXFtMqsPhMFkxOga6Okcetr3El8zuRGp5j5O5Sjtgr4cV2exWy008VL5VIIWiPmxo1J7O3RV4WLiMaXQW/r9ELOc7j/AGyexbEu3iwrCdGr+Id2+Hn9WxV7VhOjT/EO7fDz+rYs2PxvMxpf5Z96MVt/H+YYfhA/QVCCm/b994YfhA+dQgl98U20X8ugiIqZ0QiIgCIiAIiIAiIgCIiAIiIAph2A/cFX8J/ZCh5THsALW22sc4nQVHHTj7lvYrVm0qqyUNJJu3eOBt3SC/kwb4VcXzqtysnt7LH7K5HajXyuItPfxKrYt79p1dnYR6JTVvh9rCkjZViAkkZkd3HVUkGskLHe60BO+e4d3LX1LAbO6eyOuE1dfKmJkVKA5kT3DzydeOh56cOHiu7n2cTXoG325zobcODuG6ZfV2N8P+iioqEFrz8ET3DqVHyUNnazY8w2sVEdUaTGmsEMZOs8gJ3j3tbry9PxLO7PNrtJWObQZQ2KnmPBlVoerd4O48PT/wBFBKLZXlVS1smktG28oamPHrJb264HNap3X+1Nc+2zO3p42O1EMh91p2A8/l7VldkEUOLYpPcrzURUTayQaddw0Gnm+g8Ne9YbZzmjrdiclBf7w00EjxFDCRvyMbodewnd4ad48NQta2u1s9RlksQucVfRMa11M6F32vdI14eKmdSnB8tHe+rsKqpVqq5tU3Lr7UiVNsNtZlmBQXSyTMrfJZes1i1O+zlw5gaa8u8KvK2TBMyu2I3E1FA/fhfwlgcfNd4+BWV2nUmOVjKfKcYqGtpq6RzKijedJIZvbHh3HXny+NQV5xrdNbH1os2tOds+Sltj1P8ATNGVhejUP9Abqf8AeB/VsVelYLo4TQQ4BdDJIxrvL3cz2dWxbWTSqpvia6VTlbtLtRjNv33hh+ED51CCm7b3LDJj8YjcCRUN7R3H6FCKXrTq7DbRiaoLIREVQ6AREQBERAEREAREQBERAEREAUgbNY8bdZqt17xu43WTrfNkpoXuDG6Dhq06a68VH62G2+zS12L7J29t7pLS5295REJGwEk6a7w83mAPUoq0daOM4MrVz0txJb4tnDRo/AsjGn9ElH7S/Qi2ZHlguQeqjm+uopdlGSu55BdT6at/0r8jJsjHK/3Qflb/AKVV5rU+p+bJFGiu334kvNg2af8Ap7kZ/IZvrL66DZj27PckH5DN9dRbarvnFynMVsuV/rJWjUtgnleQO/gV1XZTlAJa7IbuPA1kn0rHNZ/U/NjFHj78SXTFsrHPAslH5FJ9ZfWx7KO3AslP5FJ9ZQ+coyU88gup/K3/AEp7J8k/CC6/nb/pTmk/qfmzOKPH34kzCn2Tn/y8yk+iil+suUQ7JNNDs3yn8ym+uoWGV5QOWRXYflkn0r77LMp/CO7/AJ5J9Kc0qfU/NjFHj78SaQ3ZIB/JrlB/IZfrr99Xsf467OMq9VBL9dQl7K8o/CO7/nkn0p7K8n/CK7fnkn0rHNKn1PzfoMUePvxJw6vY8Rp+5vlR9FBL9dfWs2Nta4fubZdx7fIZfrqDhlWTj/xFdvzyT6V99luU/hHd/wA8k+lOaVPqfm/QYo8ffib5tTiwQ4yx+M4rfbTVtlbvS1UMgjLeOo1cSopWSuF+vVwp/J667VtTCTruSzOcNfQSsardCnKnDVk8+OSOWrno7giIpjUIiIAiIgCIiAIiIAiIgCIiAK/WGWuhrdlVmtNXTNfS1FnhhfE7kWuiAc35VQVXopsjON7C6HIhT9caSzRPEYOm8dxo09Wuq4+llJ8mo78mkioe1bC6zBcuqLNUnfhP2yml1/hIySAT3EaEHxC1NXJ2xY5Q7V9l9PesfkiqKyIGooXDQOeNNHRnu105dhACjHosbNzdLuMwu8WlJQvIpY3t4SSj3R8G/p9CnpX8eQc571sa4myewmTYLgceCYfHFUxR/ZWt0lrJQOIPYzXuAOniSVWHpFR7m2bIAGgb0sZAA74mK3mG5tacou16t9uY9/2JmEEspPmucdfa+ALeay1i2e4li98um07InRSXCZragzVDfNo49wNIb6u3xXDWkeZ1ZVKyblLcu/GEb0acqkigvsUynquu9jd56v3/AJDJp8e6sMr52TpK4rf8tjxuyWW8XB8pIZOyNoDiP9nXVa/0ysGwp+HVOWTSU1tvzXgxuYAHVjuA3CO3hx18PFW6OnKquI0bii4627bn7E7t04txlnBTShoa2vl6qipJ6mT3sUZcfkXfuWM5FbWF9fZLhTsHN0kDgB69FZW5utmyvZ8am2W0yCEsDgSNZHu4bzjpx5hahjG3eCqr44L7bBSQu4ddE/eDT4g8dP8AGi6EbyrUzKnDMV5nUlou3otU7irqzfDYiCIaSqmhkmhpppIo/bvZGS1vpI5Ls2qzXa6uLbZbKysI59RC5+nxBXLw0WWos0suPildQVErnF9O0BjnaN3ncOGpI0PoUYybVbTjeQU+HYhjbJ6aGcQebMWNdIXaEAAEu49pPEruRoQVKNScsJ8DyFW9qcvOhShrOL352d/oQdS4lk9Vd22iCw3B9e4bwp+ocH6d+h7FlLrsw2iWuETV+FX6KM+68ie4fICvQS8XXHdluFzXm/VLIomhvXzsZvPnkOujWDnrqToPSoZj6XuKvuvUvxa5soDw67rGF4Pfp3eteR/zVzXnJ2dHXgnvzjJ2KdHEE6rxJ9RVGw4ZlV+tVZdbNYK+voqIa1EsMRcGfOfUsAvVDGZ7PcLFT19kbD5DVM34nRN0Dg7t0XlvcvvjU/2z/wBJVrRGlnpCVROGrq47+vf5CtR5PG3OTroiLtEIREQBERAEREAREQBERAEREAVzs0G70YpB/wC34f7jVTFXPzUh3RjlI5fYCD+41cvSH96X/wBGr6iMOiftCNBczhl0nApqlxkoXP4Bkg5s/GHLxA71JXSS2gDDcWFttkrRdrq0iNzW+0Z7p58eOg9JVNVyTzSzv35pHyO73HUqSpo+nOuqr8jONuSy/Qp+9uQ/28P6Cpr6WWP3zKtlbLVjkRlnfcaYlg4Es1cNdfBxaoV6FI/zVkZ/n4P7rlOmz/apbK/aHeNn90MVPcbe5nkBcdPKGGMOIHZvN3j3ajxC83pmNaN3zilHLhh/gsW8o5cH1mr7OMJxDo94BNlmWVEUl5fHpLKAHO3iOEEI4a66ev0KvjLlf+kLtsoqa4tkZQue7SOIDSjpRxPHt7OPaSrLbc9htTtLvsNyky2roqSONrPJRBvsBHMjiOPq+dc+JYFgmwfDq28PujI6tzSHXSvABLiPNYGtB0HgNTxVe10hRhF19ZzuJ7FsfRz2dxa5KUpKO6KNU2y3PD8KvNPjd5qf3vcKffa2SIljW66ecRrz7dQo+m2abN8tZ5VZZREGnRzrZUN3Cezg7UD0aarubYMAG0SRmRUV2D7o+Mbsj370UrdOGunLwIHbyWm7MNleV2HMqO6XGWmp6andq/clJ39Rpp2a8x9C69pGNOgnyrU1v4s9BJXEqipV6SnDqfYu8lzZjj0mI4ayzvk8rfBJI5kgaWghzi4evQ6aeCrnsILH7d8WdUcdbxGePvt7UfLorXsewUri8MDQwkhp10HYVSGy3OazZDS3al/haSpbMz0tdqvVXalWsoR63F/dHgaEI07+4Udyl+2Wv/ygjqgWLE2j7nM8+9/W3WKn69D6mnw7pCbImOa4FsnFjgdZaCpDeIPiN70FpUNUPQ+rPsz+/Mwp3WwcdYaZ3XHw48F43Q2lbeztub3D1ZRb3rftyditSlOWtHamSz0O5JZuj9aBN7iaoY3h7nrnaepUFuv30q/7d/8AeK9ScXsduxnH6GyWmDyeipIhFCze1IaPFeW93++tX/bv/vFbfx2sq1xc1IrCbT88i5jqxijqoiL1ZUCIiAIiIAiIgCIiAIiIAiIgC2GpzXKKnFI8WmvFQ+0RkbtPw00B1AJ01I17NdFry2qy5LBBaaa3VcEbw10jHyGEOJj3d6Jp72tlJeR26BNWMntNZNpZSyaqikHy7DKiikr56WLfiLftDYmxmfhS72gaeHFlQfx1j57ti7hK19A2QmENDoqZkW84OedO3d4Fg1HHhz75HTS6yJVm/wDyzGYjmGSYlLPJj11moTOAJQ0BzX6ctQ4EcNeaxVxr6y43Ca4VtQ+eqmfvySuPnOd3rbaq/YuSOrtcLiZG6uFExujN9xLdNfekDXnw9a4sPyu32aioKesstJXmC5GqL5WnWNv2ocNDx4NfwPbunsWvJQUs5RnlJYyomRoNte1SipRTQZtczG3g0SObIR63Ala3mWY5PmNcytya81VznYN1jpiNGjwAAAWfpb/g4paHr8fcaiNhEzgwHV2g1PcdTqeIOnguja73jkNZrU2qF0DW04brTNcXBrR1wPi468ez1qOFpRhLWikn2pGeXm1tTMXj+V5HYRu2i71NMz3gIc0ehrtQFkq3aRm9XTvgmyGq6t/tgwNYfjABC+Ynk9DZoqNlRa4qsw3IVm88adXpuAaaHjwDuHLXQ9i7M96w99PF1NndHUBrtHvYHhjtDxI90CTroddPkO3IU5dJ4yTK8rwWom8d+zyMFQ5RkVBbZrbSXisgpJiTJE2QgOJ5rDrdLnkVhrrm6pdR6N3tSHU4eHN3iS0Au80kbvHs0WGt12igs/kO9NCOsc+ZkfKpaQBuOOoIHA9/MqWUVu1skEZPa9XDOXCszyjDK99bjF4qLbNIN15j0IeO4tIIPxLf6vpJbXamjdTeyGGLUadbDRRMePWGrXI8hxGnv8VfS2oxxxujfumFpGgc4lunIO0LPOHvfj/NuyPD6WniY7H5JS6n6mbUgE+dGSSRpr7V57+Onor1LG3qy1pqLfa0FcVFuizpY5tJzvHLRV2qy5PcaOkq+MrGSanXtLSeLSe9pC1JbpVZBYJbaYRSRumELoyZKFhLj1Za3dO99r0dqfN994LS1tyUINuONu8kjNyW1BERZNgiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiIAiIgCIiAIiID/9k=" alt="Logo PKBM">
+      </div>
+    </div>
+  </div>
+
+  <div class="instansi">
+    <div class="instansi-name" id="namaInstansi">PKBM Yayasan Mesra Media Cendekia</div>
+    <div class="instansi-sub" id="subInstansi">Pusat Kegiatan Belajar Masyarakat</div>
+  </div>
+
+  <!-- Hewan Qurban SVG Illustrations -->
+  <div class="hewan-section">
+    <div class="section-title">🌙 Hewan Qurban Idul Adha 🌙</div>
+    <div class="hewan-grid">
+
+      <!-- SAPI -->
+      <div class="hewan-card">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Sky -->
+          <rect width="280" height="200" fill="#1a4a2a"/>
+          <!-- Hills -->
+          <ellipse cx="70" cy="195" rx="110" ry="45" fill="#1d5c30"/>
+          <ellipse cx="230" cy="198" rx="100" ry="38" fill="#1d5c30"/>
+          <!-- Grass -->
+          <rect x="0" y="162" width="280" height="38" fill="#2d7a40"/>
+          <ellipse cx="140" cy="162" rx="145" ry="14" fill="#2d7a40"/>
+          <!-- Flowers in grass -->
+          <circle cx="20" cy="162" r="3" fill="#f0d060"/>
+          <circle cx="50" cy="165" r="2.5" fill="#ff9988"/>
+          <circle cx="240" cy="163" r="3" fill="#f0d060"/>
+          <circle cx="265" cy="166" r="2.5" fill="#ff9988"/>
+
+          <!-- SAPI BODY -->
+          <g class="breathe">
+            <!-- Body main -->
+            <ellipse cx="155" cy="130" rx="80" ry="48" fill="#7B4F2E"/>
+            <!-- White patch on body -->
+            <ellipse cx="170" cy="118" rx="32" ry="22" fill="#f5efe8"/>
+            <ellipse cx="140" cy="140" rx="20" ry="14" fill="#f5efe8"/>
+            <!-- Neck -->
+            <ellipse cx="90" cy="115" rx="28" ry="22" fill="#7B4F2E"/>
+            <!-- HEAD -->
+            <ellipse cx="65" cy="105" rx="36" ry="32" fill="#7B4F2E"/>
+            <!-- Ear right -->
+            <ellipse cx="43" cy="83" rx="10" ry="15" fill="#9B6F4E" transform="rotate(-20,43,83)" class="ear-flap"/>
+            <ellipse cx="43" cy="84" rx="6" ry="10" fill="#d4a090" transform="rotate(-20,43,84)"/>
+            <!-- Ear left -->
+            <ellipse cx="88" cy="79" rx="10" ry="14" fill="#9B6F4E" transform="rotate(15,88,79)"/>
+            <ellipse cx="88" cy="80" rx="6" ry="9" fill="#d4a090" transform="rotate(15,88,80)"/>
+            <!-- Horns -->
+            <path d="M52,78 Q38,55 28,48" stroke="#d4a070" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M80,76 Q90,55 98,46" stroke="#d4a070" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <!-- Muzzle -->
+            <ellipse cx="55" cy="120" rx="24" ry="17" fill="#c49080"/>
+            <!-- Nostrils -->
+            <ellipse cx="47" cy="123" rx="5" ry="4" fill="#7a3020"/>
+            <ellipse cx="63" cy="123" rx="5" ry="4" fill="#7a3020"/>
+            <!-- Eye -->
+            <circle cx="73" cy="98" r="8" fill="#1a0800"/>
+            <circle cx="76" cy="95" r="3" fill="white"/>
+            <circle cx="77" cy="94" r="1.5" fill="#111"/>
+            <!-- Eyelash -->
+            <path d="M66,93 Q70,88 75,91" stroke="#1a0800" stroke-width="1.5" fill="none"/>
+            <!-- Legs front -->
+            <rect x="106" y="168" width="18" height="32" rx="4" fill="#6a4025"/>
+            <rect x="128" y="168" width="18" height="32" rx="4" fill="#6a4025"/>
+            <!-- Hooves front -->
+            <rect x="105" y="195" width="20" height="6" rx="3" fill="#2a1508"/>
+            <rect x="127" y="195" width="20" height="6" rx="3" fill="#2a1508"/>
+            <!-- Legs back -->
+            <rect x="165" y="168" width="18" height="32" rx="4" fill="#6a4025"/>
+            <rect x="188" y="168" width="18" height="32" rx="4" fill="#6a4025"/>
+            <!-- Hooves back -->
+            <rect x="164" y="195" width="20" height="6" rx="3" fill="#2a1508"/>
+            <rect x="187" y="195" width="20" height="6" rx="3" fill="#2a1508"/>
+            <!-- Tail -->
+            <g class="tail-wag">
+              <path d="M228,125 Q250,110 245,95" stroke="#7B4F2E" stroke-width="6" fill="none" stroke-linecap="round"/>
+              <!-- Tuft -->
+              <ellipse cx="244" cy="90" rx="10" ry="8" fill="#5a3018"/>
+            </g>
+            <!-- Udder -->
+            <ellipse cx="152" cy="172" rx="20" ry="10" fill="#d4a0a0"/>
+          </g>
+
+          <!-- Stars in sky -->
+          <circle cx="30" cy="25" r="1.5" fill="white" opacity=".8"/>
+          <circle cx="210" cy="18" r="2" fill="white" opacity=".9"/>
+          <circle cx="250" cy="35" r="1" fill="white" opacity=".7"/>
+          <circle cx="15" cy="50" r="1" fill="white" opacity=".6"/>
+
+          <!-- Label banner -->
+          <rect x="0" y="0" width="280" height="22" fill="rgba(0,0,0,.4)"/>
+          <text x="140" y="15" text-anchor="middle" fill="#f0d060" font-size="11" font-family="Poppins,sans-serif" font-weight="700" letter-spacing="2">SAPI QURBAN</text>
+        </svg>
+        <div class="hewan-card-label">🐄 Sapi</div>
+      </div>
+
+      <!-- KAMBING -->
+      <div class="hewan-card">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Sky warm -->
+          <rect width="280" height="200" fill="#2a3d1a"/>
+          <ellipse cx="70" cy="195" rx="120" ry="50" fill="#1f5028"/>
+          <rect x="0" y="158" width="280" height="42" fill="#3a8c50"/>
+          <ellipse cx="140" cy="158" rx="145" ry="12" fill="#3a8c50"/>
+          <!-- Sunlight glow -->
+          <circle cx="240" cy="30" r="22" fill="#f5c84020" opacity=".6"/>
+
+          <!-- Flowers -->
+          <circle cx="30" cy="160" r="3" fill="#f0d060"/>
+          <circle cx="35" cy="158" r="2" fill="#f0d060"/>
+          <circle cx="255" cy="161" r="3" fill="#f0d060"/>
+          <circle cx="15" cy="165" r="2" fill="#ffaacc"/>
+
+          <!-- KAMBING BODY -->
+          <g class="breathe">
+            <!-- Body -->
+            <ellipse cx="155" cy="130" rx="72" ry="42" fill="#e8dcc8"/>
+            <!-- Neck -->
+            <ellipse cx="97" cy="112" rx="24" ry="18" fill="#e8dcc8"/>
+            <!-- HEAD -->
+            <ellipse cx="75" cy="97" rx="28" ry="26" fill="#d4c8b0"/>
+            <!-- Dark face strip -->
+            <ellipse cx="72" cy="105" rx="12" ry="10" fill="#b8a890"/>
+            <!-- Ears -->
+            <ellipse cx="52" cy="90" rx="8" ry="16" fill="#d4c8b0" transform="rotate(-30,52,90)" class="ear-flap"/>
+            <ellipse cx="52" cy="91" rx="5" ry="10" fill="#e8c0b0" transform="rotate(-30,52,91)"/>
+            <ellipse cx="98" cy="87" rx="8" ry="15" fill="#d4c8b0" transform="rotate(20,98,87)"/>
+            <ellipse cx="98" cy="88" rx="5" ry="9" fill="#e8c0b0" transform="rotate(20,98,88)"/>
+            <!-- Horns curved -->
+            <path d="M63,78 Q50,55 55,42 Q62,35 68,42" stroke="#9a8060" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <path d="M87,76 Q98,55 95,43 Q88,36 83,43" stroke="#9a8060" stroke-width="5" fill="none" stroke-linecap="round"/>
+            <!-- Muzzle -->
+            <ellipse cx="66" cy="114" rx="16" ry="13" fill="#c8b8a0"/>
+            <!-- Nostrils -->
+            <ellipse cx="61" cy="116" rx="3.5" ry="3" fill="#7a6040"/>
+            <ellipse cx="71" cy="116" rx="3.5" ry="3" fill="#7a6040"/>
+            <!-- Eye -->
+            <ellipse cx="82" cy="93" rx="6" ry="5" fill="#1a1008"/>
+            <circle cx="84" cy="91" r="2" fill="white"/>
+            <circle cx="84.5" cy="90.5" r="1" fill="#111"/>
+            <!-- Beard -->
+            <path d="M64,122 Q60,130 58,138 Q62,140 66,138 Q68,132 65,122" fill="#b8a878"/>
+            <path d="M68,122 Q65,132 64,140 Q68,142 72,140 Q72,132 70,122" fill="#a89860"/>
+            <!-- Legs -->
+            <rect x="108" y="165" width="13" height="35" rx="4" fill="#c8bc9a"/>
+            <rect x="127" y="165" width="13" height="35" rx="4" fill="#c8bc9a"/>
+            <rect x="162" y="165" width="13" height="35" rx="4" fill="#c8bc9a"/>
+            <rect x="181" y="165" width="13" height="35" rx="4" fill="#c8bc9a"/>
+            <!-- Hooves -->
+            <rect x="107" y="196" width="15" height="5" rx="2" fill="#4a3820"/>
+            <rect x="126" y="196" width="15" height="5" rx="2" fill="#4a3820"/>
+            <rect x="161" y="196" width="15" height="5" rx="2" fill="#4a3820"/>
+            <rect x="180" y="196" width="15" height="5" rx="2" fill="#4a3820"/>
+            <!-- Tail -->
+            <g class="tail-wag">
+              <path d="M222,118 Q240,105 238,92" stroke="#c8bc9a" stroke-width="5" fill="none" stroke-linecap="round"/>
+              <ellipse cx="237" cy="88" rx="7" ry="6" fill="#b8a888"/>
+            </g>
+          </g>
+
+          <!-- Stars -->
+          <circle cx="20" cy="20" r="1.5" fill="white" opacity=".7"/>
+          <circle cx="200" cy="15" r="1.5" fill="white" opacity=".8"/>
+          <circle cx="260" cy="28" r="1" fill="white" opacity=".6"/>
+
+          <rect x="0" y="0" width="280" height="22" fill="rgba(0,0,0,.4)"/>
+          <text x="140" y="15" text-anchor="middle" fill="#f0d060" font-size="11" font-family="Poppins,sans-serif" font-weight="700" letter-spacing="2">KAMBING QURBAN</text>
+        </svg>
+        <div class="hewan-card-label">🐐 Kambing</div>
+      </div>
+
+      <!-- DOMBA -->
+      <div class="hewan-card">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Background meadow -->
+          <rect width="280" height="200" fill="#1e3d18"/>
+          <ellipse cx="80" cy="195" rx="130" ry="52" fill="#1d5228"/>
+          <rect x="0" y="160" width="280" height="40" fill="#32784a"/>
+          <ellipse cx="140" cy="160" rx="145" ry="13" fill="#32784a"/>
+
+          <!-- Flowers -->
+          <circle cx="25" cy="162" r="3" fill="#f0d060"/>
+          <circle cx="260" cy="165" r="3" fill="#ff99aa"/>
+          <circle cx="45" cy="167" r="2" fill="#ffddaa"/>
+          <circle cx="240" cy="162" r="2.5" fill="#f0d060"/>
+
+          <!-- DOMBA BODY -->
+          <g class="breathe">
+            <!-- Fluffy wool body - many overlapping circles -->
+            <circle cx="155" cy="130" r="48" fill="#f0ece0"/>
+            <circle cx="130" cy="120" r="38" fill="#f0ece0"/>
+            <circle cx="175" cy="118" r="38" fill="#f0ece0"/>
+            <circle cx="140" cy="108" r="32" fill="#f5f2ea"/>
+            <circle cx="168" cy="108" r="30" fill="#f5f2ea"/>
+            <circle cx="152" cy="100" r="28" fill="#faf8f2"/>
+            <circle cx="200" cy="128" r="32" fill="#f0ece0"/>
+            <circle cx="110" cy="128" r="30" fill="#f0ece0"/>
+            <circle cx="155" cy="148" r="35" fill="#ece8da"/>
+            <circle cx="125" cy="143" r="28" fill="#ece8da"/>
+            <circle cx="183" cy="143" r="28" fill="#ece8da"/>
+            <!-- Texture shading circles -->
+            <circle cx="145" cy="95" r="15" fill="#e8e4d8" opacity=".6"/>
+            <circle cx="170" cy="93" r="13" fill="#e8e4d8" opacity=".5"/>
+            <circle cx="115" cy="118" r="16" fill="#e8e4d8" opacity=".4"/>
+            <circle cx="196" cy="118" r="16" fill="#e8e4d8" opacity=".4"/>
+
+            <!-- NECK -->
+            <ellipse cx="100" cy="120" rx="20" ry="16" fill="#e8e4d8"/>
+            <!-- HEAD dark face -->
+            <ellipse cx="78" cy="108" rx="28" ry="25" fill="#5a4030"/>
+            <!-- Wool on forehead -->
+            <circle cx="82" cy="87" r="14" fill="#f0ece0"/>
+            <circle cx="68" cy="88" r="10" fill="#f0ece0"/>
+            <circle cx="93" cy="88" r="10" fill="#ece8da"/>
+            <!-- Ears floppy -->
+            <ellipse cx="54" cy="108" rx="9" ry="18" fill="#7a5540" transform="rotate(-25,54,108)" class="ear-flap"/>
+            <ellipse cx="54" cy="109" rx="5" ry="12" fill="#c09080" transform="rotate(-25,54,109)"/>
+            <ellipse cx="102" cy="105" rx="9" ry="16" fill="#7a5540" transform="rotate(15,102,105)"/>
+            <ellipse cx="102" cy="106" rx="5" ry="10" fill="#c09080" transform="rotate(15,102,106)"/>
+            <!-- Muzzle -->
+            <ellipse cx="70" cy="122" rx="18" ry="14" fill="#7a6050"/>
+            <!-- Nostrils -->
+            <ellipse cx="64" cy="124" rx="3.5" ry="3" fill="#3a2010"/>
+            <ellipse cx="76" cy="124" rx="3.5" ry="3" fill="#3a2010"/>
+            <!-- Smile -->
+            <path d="M62,128 Q70,132 78,128" stroke="#3a2010" stroke-width="2" fill="none" stroke-linecap="round"/>
+            <!-- Eye -->
+            <circle cx="83" cy="105" r="7" fill="#1a1000"/>
+            <circle cx="85" cy="103" r="2.5" fill="white"/>
+            <circle cx="85.5" cy="102.5" r="1.2" fill="#111"/>
+            <!-- Cute eyelashes -->
+            <path d="M77,100 Q80,95 84,98" stroke="#1a1000" stroke-width="1.5" fill="none"/>
+
+            <!-- Legs short and stubby -->
+            <rect x="115" y="172" width="16" height="28" rx="5" fill="#5a4030"/>
+            <rect x="137" y="172" width="16" height="28" rx="5" fill="#5a4030"/>
+            <rect x="162" y="172" width="16" height="28" rx="5" fill="#5a4030"/>
+            <rect x="184" y="172" width="16" height="28" rx="5" fill="#5a4030"/>
+            <!-- Hooves -->
+            <rect x="114" y="196" width="18" height="5" rx="2" fill="#1a1000"/>
+            <rect x="136" y="196" width="18" height="5" rx="2" fill="#1a1000"/>
+            <rect x="161" y="196" width="18" height="5" rx="2" fill="#1a1000"/>
+            <rect x="183" y="196" width="18" height="5" rx="2" fill="#1a1000"/>
+            <!-- Fluffy tail -->
+            <circle cx="220" cy="135" r="14" fill="#f0ece0"/>
+            <circle cx="226" cy="128" r="10" fill="#faf8f2"/>
+          </g>
+
+          <!-- Stars -->
+          <circle cx="15" cy="18" r="1.5" fill="white" opacity=".7"/>
+          <circle cx="215" cy="22" r="1.5" fill="white" opacity=".8"/>
+          <circle cx="255" cy="12" r="1" fill="white" opacity=".6"/>
+
+          <rect x="0" y="0" width="280" height="22" fill="rgba(0,0,0,.4)"/>
+          <text x="140" y="15" text-anchor="middle" fill="#f0d060" font-size="11" font-family="Poppins,sans-serif" font-weight="700" letter-spacing="2">DOMBA QURBAN</text>
+        </svg>
+        <div class="hewan-card-label">🐑 Domba</div>
+      </div>
+
+      <!-- SCENE BERBAGI -->
+      <div class="hewan-card">
+        <svg viewBox="0 0 280 200" xmlns="http://www.w3.org/2000/svg">
+          <!-- Sunset sky -->
+          <rect width="280" height="200" fill="#0d2010"/>
+          <rect x="0" y="100" width="280" height="100" fill="#1a4025"/>
+          <!-- Glow at horizon -->
+          <ellipse cx="140" cy="105" rx="130" ry="30" fill="#f0c03820" opacity=".5"/>
+          <!-- Ground -->
+          <rect x="0" y="148" width="280" height="52" fill="#2a6535"/>
+
+          <!-- Mosque silhouette -->
+          <rect x="175" y="65" width="60" height="85" fill="#0a1808"/>
+          <!-- Dome -->
+          <ellipse cx="205" cy="65" rx="30" ry="22" fill="#0a1808"/>
+          <!-- Minaret -->
+          <rect x="165" y="40" width="14" height="55" fill="#0a1808"/>
+          <path d="M165,40 L172,22 L179,40 Z" fill="#0a1808"/>
+          <rect x="230" y="50" width="12" height="50" fill="#0a1808"/>
+          <path d="M230,50 L236,34 L242,50 Z" fill="#0a1808"/>
+          <!-- Windows mosque -->
+          <ellipse cx="205" cy="85" rx="8" ry="12" fill="#f0c03840"/>
+          <ellipse cx="185" cy="100" rx="5" ry="8" fill="#f0c03830"/>
+          <ellipse cx="225" cy="100" rx="5" ry="8" fill="#f0c03830"/>
+          <!-- Crescent on dome -->
+          <circle cx="205" cy="46" r="5" fill="#c9a227"/>
+          <circle cx="208" cy="44" r="3.5" fill="#0a1808"/>
+
+          <!-- Trees -->
+          <rect x="30" y="120" width="8" height="35" fill="#3a2a18"/>
+          <circle cx="34" cy="112" r="20" fill="#1a4a22"/>
+          <circle cx="24" cy="118" r="14" fill="#1a4a22"/>
+          <circle cx="44" cy="118" r="14" fill="#1f5428"/>
+
+          <!-- Big pot / cauldron -->
+          <ellipse cx="100" cy="148" rx="30" ry="12" fill="#5a4020"/>
+          <path d="M72,148 Q68,185 100,188 Q132,185 128,148 Z" fill="#7a5830"/>
+          <ellipse cx="100" cy="148" rx="30" ry="12" fill="#8a6838"/>
+          <!-- Fire under pot -->
+          <ellipse cx="100" cy="188" rx="22" ry="5" fill="#ff620050"/>
+          <path d="M85,188 Q90,175 100,170 Q110,175 115,188" fill="#ff8800" opacity=".8"/>
+          <path d="M90,188 Q93,178 100,173 Q107,178 110,188" fill="#ffcc00" opacity=".9"/>
+          <!-- Steam -->
+          <path d="M88,145 Q84,135 88,125 Q92,135 88,145" stroke="#ffffff30" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M100,143 Q96,132 100,120 Q104,132 100,143" stroke="#ffffff25" stroke-width="3" fill="none" stroke-linecap="round"/>
+          <path d="M112,145 Q108,134 112,123 Q116,134 112,145" stroke="#ffffff30" stroke-width="3" fill="none" stroke-linecap="round"/>
+
+          <!-- People silhouettes distributing -->
+          <!-- Person 1 (giving) -->
+          <circle cx="48" cy="140" r="8" fill="#2a1a10"/>
+          <rect x="42" y="148" width="12" height="28" rx="3" fill="#1a3d50"/>
+          <!-- Arm extending -->
+          <rect x="54" y="150" width="20" height="6" rx="3" fill="#1a3d50"/>
+          <!-- Package in hand -->
+          <rect x="72" y="147" width="14" height="12" rx="2" fill="#c9a227"/>
+          <line x1="72" y1="151" x2="86" y2="151" stroke="#8a6810" stroke-width="1.5"/>
+          <line x1="79" y1="147" x2="79" y2="159" stroke="#8a6810" stroke-width="1.5"/>
+
+          <!-- Person 2 (receiving) -->
+          <circle cx="145" cy="138" r="8" fill="#2a1a10"/>
+          <rect x="139" y="146" width="12" height="28" rx="3" fill="#4a2a18"/>
+          <!-- Arms extended receiving -->
+          <rect x="125" y="148" width="16" height="6" rx="3" fill="#4a2a18"/>
+          <!-- Hijab -->
+          <ellipse cx="145" cy="136" rx="10" ry="8" fill="#1a3d28"/>
+
+          <!-- Person 3 -->
+          <circle cx="40" cy="165" r="7" fill="#1a0e08"/>
+          <rect x="34" y="172" width="11" height="24" rx="3" fill="#3a2060"/>
+
+          <!-- Stars and moon -->
+          <circle cx="15" cy="18" r="1.5" fill="white" opacity=".9"/>
+          <circle cx="140" cy="12" r="1.5" fill="white" opacity=".8"/>
+          <circle cx="70" cy="22" r="1" fill="white" opacity=".7"/>
+          <circle cx="160" cy="28" r="1.5" fill="white" opacity=".6"/>
+          <!-- Crescent moon in sky -->
+          <circle cx="260" cy="30" r="14" fill="#f0c040" opacity=".9"/>
+          <circle cx="267" cy="25" r="11" fill="#0d2010"/>
+
+          <!-- Lights string -->
+          <line x1="0" y1="0" x2="280" y2="0" stroke="#c9a22700"/>
+          <line x1="30" y1="8" x2="250" y2="8" stroke="#c9a22760" stroke-width="1" stroke-dasharray="4 6"/>
+
+          <!-- Banner text -->
+          <rect x="0" y="0" width="280" height="22" fill="rgba(0,0,0,.5)"/>
+          <text x="140" y="15" text-anchor="middle" fill="#f0d060" font-size="11" font-family="Poppins,sans-serif" font-weight="700" letter-spacing="2">BERBAGI BERKAH</text>
+        </svg>
+        <div class="hewan-card-label">🤲 Aktivitas Qurban</div>
+      </div>
+
+    </div>
+  </div><!-- /hewan -->
+
+  <!-- Pesan Ucapan -->
+  <div class="pesan-section">
+    <div class="pesan-box">
+      <div class="pesan-text" id="pesanText">
+        تَقَبَّلَ اللَّهُ مِنَّا وَمِنْكُمْ<br><br>
+        Semoga Allah menerima amal ibadah kita semua.<br>
+        Di hari yang penuh berkah ini, kami mengucapkan<br>
+        <strong style="color:var(--gold-light)">Selamat Hari Raya Idul Adha 1446 H</strong>,<br>
+        semoga semangat berqurban menjadi wasilah<br>
+        untuk saling berbagi, peduli, dan menguatkan.<br><br>
+        Mohon maaf lahir dan batin. 🌙
+      </div>
+      <div class="ttd">
+        <div>Hormat kami,</div>
+        <div><strong id="ttdNama">Kepala PKBM Yayasan Mesra Media Cendekia</strong></div>
+        <div id="ttdJabatan" style="font-size:13px;color:var(--cream-dark);margin-top:4px;"></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Edit -->
+  <div class="edit-section">
+    <h3>✏️ Sesuaikan Ucapan</h3>
+    <div class="edit-grid">
+      <input type="text" id="inpNama" placeholder="Nama Instansi"/>
+      <input type="text" id="inpSub"  placeholder="Sub-judul instansi"/>
+      <input type="text" id="inpTtd"  placeholder="Nama penanda tangan"/>
+      <input type="text" id="inpJab"  placeholder="Jabatan"/>
+      <textarea rows="4" id="inpPesan" placeholder="Tulis pesan ucapan Idul Adha..."></textarea>
+    </div>
+    <button class="btn-update" onclick="applyEdit()">✔ Terapkan Perubahan</button>
+  </div>
+
+  <div class="footer">© 2025 PKBM Yayasan Mesra Media Cendekia (BY: HENRY RAFI PAKET B,KELAS 8) &nbsp;|&nbsp; Idul Adha 1446 H</div>
+
+</div></div>
+
+<script>
+const sb=document.getElementById('starsBg');
+for(let i=0;i<150;i++){
+  const s=document.createElement('div');s.className='star';
+  const sz=Math.random()*2.5+.5;
+  s.style.cssText='width:'+sz+'px;height:'+sz+'px;top:'+Math.random()*100+'%;left:'+Math.random()*100+'%;animation-delay:'+Math.random()*4+'s;animation-duration:'+(2+Math.random()*3)+'s;';
+  sb.appendChild(s);
+}
+const confettiColors=['#c9a227','#f0d060','#2d8a50','#e8d9b0','#ff9900','#fff'];
+const cc=document.getElementById('confetti');
+function spawnConfetti(){
+  const p=document.createElement('div');p.className='confetti-piece';
+  const clr=confettiColors[Math.floor(Math.random()*confettiColors.length)];
+  const size=6+Math.random()*8,left=Math.random()*100,dur=3+Math.random()*4,delay=Math.random()*6,shape=Math.random()>.5?'50%':'0';
+  p.style.cssText='left:'+left+'%;width:'+size+'px;height:'+size+'px;background:'+clr+';border-radius:'+shape+';animation-duration:'+dur+'s;animation-delay:'+delay+'s;';
+  cc.appendChild(p);
+  setTimeout(()=>p.remove(),(dur+delay)*1000+500);
+}
+setInterval(()=>{for(let i=0;i<3;i++)spawnConfetti();},500);
+document.getElementById('logoInput').addEventListener('change',function(){
+  if(!this.files[0])return;
+  const url=URL.createObjectURL(this.files[0]);
+  document.getElementById('logoImg').src=url;
+  document.getElementById('logoImg2') && (document.getElementById('logoImg2').src=url);
+});
+function applyEdit(){
+  const nama=document.getElementById('inpNama').value.trim();
+  const sub=document.getElementById('inpSub').value.trim();
+  const ttd=document.getElementById('inpTtd').value.trim();
+  const jab=document.getElementById('inpJab').value.trim();
+  const pesan=document.getElementById('inpPesan').value.trim();
+  if(nama)document.getElementById('namaInstansi').textContent=nama;
+  if(sub)document.getElementById('subInstansi').textContent=sub;
+  if(ttd)document.getElementById('ttdNama').textContent=ttd;
+  if(jab)document.getElementById('ttdJabatan').textContent=jab;
+  if(pesan)document.getElementById('pesanText').innerHTML=pesan.replace(/\n/g,'<br>');
+  const btn=document.querySelector('.btn-update');btn.textContent='✅ Tersimpan!';
+  setTimeout(()=>btn.textContent='✔ Terapkan Perubahan',2000);
+}
+</script>
+</body>
+</html>
